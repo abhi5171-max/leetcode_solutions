@@ -5,7 +5,7 @@ def solve():
     for _ in range(t):
         a, b, x = map(int, input().split())
 
-        if a < b:
+        if x % (a + b) >= a:
             print("YES")
         else:
             print("NO")
